@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#fff9f0" />
+    <meta name="description" content="可自建词库的韩语间隔复习工具" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icons/icon.svg" />
+    <link rel="stylesheet" href="./styles.css" />
+    <title>모아 · 韩语词本</title>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <button class="brand" data-route="home" aria-label="回到首页">
+          <span class="brand-mark">ㅁ</span>
+          <span><strong>모아</strong><small>把韩语一点点收集起来</small></span>
+        </button>
+        <button class="icon-btn" id="settingsButton" aria-label="设置">⚙</button>
+      </header>
+
+      <main id="app" aria-live="polite"></main>
+
+      <nav class="bottom-nav" aria-label="主导航">
+        <button data-route="home" class="active"><span>⌂</span>今天</button>
+        <button data-route="add"><span>＋</span>添加</button>
+        <button data-route="book"><span>▤</span>词本</button>
+        <button data-route="progress"><span>◔</span>进度</button>
+      </nav>
+    </div>
+
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

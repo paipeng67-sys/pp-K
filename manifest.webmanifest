@@ -1,0 +1,10 @@
+{
+  "name": "모아 · 韩语词本",
+  "short_name": "모아",
+  "description": "可自建词库的韩语间隔复习工具",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fffdf9",
+  "theme_color": "#ff835c",
+  "icons": [{ "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
